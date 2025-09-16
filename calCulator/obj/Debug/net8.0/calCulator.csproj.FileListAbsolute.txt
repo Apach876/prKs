@@ -1,0 +1,14 @@
+C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\calCulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\calCulator.AssemblyInfoInputs.cache
+C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\calCulator.AssemblyInfo.cs
+C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\calCulator.csproj.CoreCompileInputs.cache
+C:\Users\artem\source\repos\calCulator\calCulator\bin\Debug\net8.0\calCulator.exe
+C:\Users\artem\source\repos\calCulator\calCulator\bin\Debug\net8.0\calCulator.deps.json
+C:\Users\artem\source\repos\calCulator\calCulator\bin\Debug\net8.0\calCulator.runtimeconfig.json
+C:\Users\artem\source\repos\calCulator\calCulator\bin\Debug\net8.0\calCulator.dll
+C:\Users\artem\source\repos\calCulator\calCulator\bin\Debug\net8.0\calCulator.pdb
+C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\calCulator.dll
+C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\refint\calCulator.dll
+C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\calCulator.pdb
+C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\calCulator.genruntimeconfig.cache
+C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\ref\calCulator.dll
