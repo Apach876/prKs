@@ -12,3 +12,4 @@ C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\refint\calCul
 C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\calCulator.pdb
 C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\calCulator.genruntimeconfig.cache
 C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\ref\calCulator.dll
+C:\Users\artem\source\repos\calCulator\calCulator\obj\Debug\net8.0\calCulator.sourcelink.json
